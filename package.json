@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-nexmo-external-accounts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "External Accounts API is used to manage accounts for Viber Business Messages, Facebook Messenger and Whatsapp for use in the Messages and [Dispa..",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-nexmo-external-accounts",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "nexmo-external-accounts"

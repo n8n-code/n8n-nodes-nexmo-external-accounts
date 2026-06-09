@@ -93,7 +93,7 @@ export const applicationDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "External Id",
+			"displayName": "External ID",
 			"name": "external_id",
 			"required": true,
 			"description": "External id of the account you want to assign an application to. This is channel dependent. For Facebook it will be your Facebook Page ID, for Viber your Viber Service Message ID and for WhatsApp your WhatsApp number.",
@@ -238,7 +238,7 @@ export const applicationDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "External Id",
+			"displayName": "External ID",
 			"name": "external_id",
 			"required": true,
 			"description": "External id of the account you want to unlink an application from",
@@ -256,7 +256,7 @@ export const applicationDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Application Id",
+			"displayName": "Application ID",
 			"name": "application_id",
 			"required": true,
 			"description": "Id of the application you want to unlink",

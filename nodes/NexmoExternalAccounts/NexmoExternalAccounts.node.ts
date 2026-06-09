@@ -7,14 +7,14 @@ import { applicationDescription } from './resources/application';
 
 export class NexmoExternalAccounts implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nexmo-external-accounts',
+		displayName: 'Nexmo External Accounts',
 		name: 'N8nDevNexmoExternalAccounts',
 		icon: { light: 'file:./nexmo-external-accounts.svg', dark: 'file:./nexmo-external-accounts.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'External Accounts API is used to manage accounts for Viber Business Messages, Facebook Messenger and Whatsapp for use in the Messages and [Dispa..',
-		defaults: { name: 'nexmo-external-accounts' },
+		defaults: { name: 'Nexmo External Accounts' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

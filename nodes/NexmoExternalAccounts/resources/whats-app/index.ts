@@ -49,7 +49,7 @@ export const whatsAppDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "External Id",
+			"displayName": "External ID",
 			"name": "external_id",
 			"required": true,
 			"description": "External id of the account you want to retrieve. In this case it will be the WhatsApp number.",

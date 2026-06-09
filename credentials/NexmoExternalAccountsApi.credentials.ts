@@ -8,7 +8,7 @@ import type {
 export class NexmoExternalAccountsApi implements ICredentialType {
 	name = 'N8nDevNexmoExternalAccountsApi';
 
-	displayName = 'nexmo-external-accounts API';
+	displayName = 'Nexmo External Accounts API';
 
 	icon: Icon = { light: 'file:../nodes/NexmoExternalAccounts/nexmo-external-accounts.svg', dark: 'file:../nodes/NexmoExternalAccounts/nexmo-external-accounts.dark.svg' };
 
@@ -22,7 +22,7 @@ export class NexmoExternalAccountsApi implements ICredentialType {
 			default: 'https://api.nexmo.com/beta/chatapp-accounts',
 			required: true,
 			placeholder: 'https://api.nexmo.com/beta/chatapp-accounts',
-			description: 'The base URL of your nexmo-external-accounts API server',
+			description: 'The base URL of your Nexmo External Accounts API server',
 		},
 		{
 			displayName: 'API Key',

@@ -53,13 +53,44 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Account | Get retrieve all accounts you own |
-| Facebook Messenger | Post create a messenger account, Delete a messenger account, Get retrieve a messenger account, Patch update a messenger account |
-| Viber Service Message | Get retrieve a viber service message account |
-| Whats App | Get retrieve a whatsapp account |
-| Application | Post link application to an account, Delete unlink application from an account |
+<details>
+<summary><b>Account</b> (1 operations)</summary>
+
+- Get Retrieve all accounts you own
+
+</details>
+
+<details>
+<summary><b>Facebook Messenger</b> (4 operations)</summary>
+
+- Post Create a Messenger account
+- Delete a Messenger account
+- Get Retrieve a Messenger account
+- Patch Update a Messenger account
+
+</details>
+
+<details>
+<summary><b>Viber Service Message</b> (1 operations)</summary>
+
+- Get Retrieve a Viber Service Message account
+
+</details>
+
+<details>
+<summary><b>Whats App</b> (1 operations)</summary>
+
+- Get Retrieve a Whatsapp account
+
+</details>
+
+<details>
+<summary><b>Application</b> (2 operations)</summary>
+
+- Post Link application to an account
+- Delete Unlink application from an account
+
+</details>
 
 ---
 

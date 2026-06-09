@@ -137,7 +137,7 @@ export const facebookMessengerDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "External Id",
+			"displayName": "External ID",
 			"name": "external_id",
 			"type": "string",
 			"default": "12345678",
@@ -256,7 +256,7 @@ export const facebookMessengerDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "External Id",
+			"displayName": "External ID",
 			"name": "external_id",
 			"required": true,
 			"description": "External id of the account you want to delete. In this case it is the Facebook Page ID.",
@@ -343,7 +343,7 @@ export const facebookMessengerDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "External Id",
+			"displayName": "External ID",
 			"name": "external_id",
 			"required": true,
 			"description": "External id of the account you want to retrieve. In this case it is the Facebook Page ID.",
@@ -430,7 +430,7 @@ export const facebookMessengerDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "External Id",
+			"displayName": "External ID",
 			"name": "external_id",
 			"required": true,
 			"description": "External id of the account you want to update. In this case it is the Facebook Page ID.",
